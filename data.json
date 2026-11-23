@@ -1,16 +1,10 @@
 {
-  "updated_at": "2026-11-16T02:41:16.259409+00:00",
+  "updated_at": "2026-11-23T03:41:01.548410+00:00",
   "sources": {
     "fear": "https://feargreedflow.com/api/fear-greed",
     "sp500": "https://fred.stlouisfed.org/series/SP500"
   },
   "weeks": [
-    {
-      "date": "2025-11-17",
-      "fear": 7.86,
-      "sp": 6614.728,
-      "n": 5
-    },
     {
       "date": "2025-11-24",
       "fear": 17.05,
@@ -313,9 +307,15 @@
     },
     {
       "date": "2026-11-09",
-      "fear": 36.74,
+      "fear": 36.5,
       "sp": 7568.864,
       "n": 5
+    },
+    {
+      "date": "2026-11-16",
+      "fear": 25.725,
+      "sp": 7314.145,
+      "n": 4
     }
   ]
 }
